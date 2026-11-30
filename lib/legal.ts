@@ -3,7 +3,7 @@ export const LEGAL = {
   product: 'Tickline',
   /** Public contact for privacy and legal requests. */
   contact: process.env.NEXT_PUBLIC_CONTACT_EMAIL?.trim() || '',
-  contactUrl: 'https://github.com/sAchin-680/Real-Time-Stock-Market/issues',
+  contactUrl: 'https://github.com/sAchin-680/TickLine/issues',
 } as const;
 
 export const LEGAL_PAGES = [

@@ -6,7 +6,7 @@
 
 Live P&L streamed tick by tick, FIFO cost basis, holdings heatmap, P&L attribution, risk metrics, price alerts and market news, in one terminal.
 
-[![CI](https://github.com/sAchin-680/Real-Time-Stock-Market/actions/workflows/ci.yml/badge.svg)](https://github.com/sAchin-680/Real-Time-Stock-Market/actions/workflows/ci.yml)
+[![CI](https://github.com/sAchin-680/TickLine/actions/workflows/ci.yml/badge.svg)](https://github.com/sAchin-680/TickLine/actions/workflows/ci.yml)
 ![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?logo=typescript&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-7-47A248?logo=mongodb&logoColor=white)
@@ -153,8 +153,8 @@ flowchart LR
 ### Run locally
 
 ```bash
-git clone https://github.com/sAchin-680/Real-Time-Stock-Market.git
-cd Real-Time-Stock-Market
+git clone https://github.com/sAchin-680/TickLine.git
+cd TickLine
 npm install
 cp .env.example .env.local   # then fill in the values below
 npm run dev                  # http://localhost:3000
