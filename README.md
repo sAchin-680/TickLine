@@ -263,6 +263,10 @@ The project deploys to **Vercel** through its GitHub integration: pull requests 
 
 Any container platform works too: `docker build -t tickline .` produces a standalone, non-root image that serves on port 3000.
 
+## License
+
+Released under the [MIT License](LICENSE).
+
 ---
 
 <sub>Market data © Finnhub and TradingView. For informational purposes only; not investment advice.</sub>
